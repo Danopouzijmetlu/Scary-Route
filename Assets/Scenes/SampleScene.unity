@@ -7385,6 +7385,14 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: 181786780c8e8664282e7e418038d4d5, type: 2}
+    - target: {fileID: 2852230998114316684, guid: 4dfb134606c035c4e8877ccf201ffaa1, type: 3}
+      propertyPath: playerMovement
+      value: 
+      objectReference: {fileID: 1308460261}
+    - target: {fileID: 2852230998114316684, guid: 4dfb134606c035c4e8877ccf201ffaa1, type: 3}
+      propertyPath: sprintBobAmount
+      value: 0.16
+      objectReference: {fileID: 0}
     - target: {fileID: 3302727999643189046, guid: 4dfb134606c035c4e8877ccf201ffaa1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -21.80362
@@ -10211,7 +10219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   controller: {fileID: 1308460258}
   anim: {fileID: 300394122}
-  walkSpeed: 6
+  walkSpeed: 2.5
   sprintSpeed: 10
   gravity: -15
   jumpHeight: 1.5
